@@ -1,0 +1,3 @@
+FLASK_APP=wsgi:app
+APP_SETTINGS=development
+FLASK_DEBUG=1

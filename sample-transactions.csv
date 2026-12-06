@@ -1,0 +1,10 @@
+date,type,amount,category,description
+2026-01-02,income,4200.00,Salary,January salary
+2026-01-03,expense,1500.00,Rent,Apartment rent
+2026-01-06,expense,82.40,Groceries,Weekly shop
+2026-01-09,expense,14.50,Dining,Coffee and lunch
+2026-01-12,expense,45.00,Transport,Monthly transit top-up
+2026-01-15,expense,120.00,Utilities,Electricity
+2026-01-19,expense,28.75,Entertainment,Movie night
+2026-01-24,expense,63.10,Groceries,Groceries
+2026-01-28,income,350.00,Freelance,Side project invoice
